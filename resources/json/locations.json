@@ -117,9 +117,18 @@
   {
     "jakimCode": "PHG07",
     "negeri": "Pahang",
-    "daerah": "Zon Khas Daerah Rompin, (Mukim Rompin, Mukim Endau, Mukim Pontian)"
+    "daerah": "Daerah Rompin, (Mukim Rompin, Mukim Endau, Mukim Pontian)"
   },
-
+  {
+    "jakimCode": "PLS01",
+    "negeri": "Perlis",
+    "daerah": "SELURUH NEGERI PERLIS"
+  },
+  {
+    "jakimCode": "PNG01",
+    "negeri": "Pulau Pinang",
+    "daerah": "SELURUH NEGERI PULAU PINANG"
+  },
   {
     "jakimCode": "PRK01",
     "negeri": "Perak",
@@ -155,124 +164,155 @@
     "negeri": "Perak",
     "daerah": "Bukit Larut"
   },
-
-  {
-    "jakimCode": "PLS01",
-    "negeri": "Perlis",
-    "daerah": "SELURUH NEGERI PERLIS"
-  },
-
-  {
-    "jakimCode": "PNG01",
-    "negeri": "Pulau Pinang",
-    "daerah": "SELURUH NEGERI PULAU PINANG"
-  },
-
   {
     "jakimCode": "SBH01",
     "negeri": "Sabah",
-    "daerah": "Bahagian Sandakan (Timur), Bukit Garam, Semawang, Temanggong, Tambisan, Bandar Sandakan, Sukau"
+    "daerah": "Bahagian Sandakan (Timur), Tomanggong, Sukau, Bandar Sandakan, Samawang, Kota Kinabatangan, Bukit Garam"
   },
   {
     "jakimCode": "SBH02",
     "negeri": "Sabah",
-    "daerah": "Beluran, Telupid, Pinangah, Terusan, Kuamut, Bahagian Sandakan (Barat)"
+    "daerah": "Bahagian Sandakan (Barat), Terusan, Beluran, Kuamut, Jambongan, Paitan, Telupid, Tongod, Pinangah"
   },
   {
     "jakimCode": "SBH03",
     "negeri": "Sabah",
-    "daerah": "Lahad Datu, Silabukan, Kunak, Sahabat, Semporna, Tungku, Bahagian Tawau (Timur)"
+    "daerah": "Bahagian Tawau (Timur), Tambisan, Sahabat, Tungku, Semporna, Silabukan, Kunak, Lahad Datu"
   },
   {
     "jakimCode": "SBH04",
     "negeri": "Sabah",
-    "daerah": "Bandar Tawau, Balong, Merotai, Kalabakan, Bahagian Tawau (Barat)"
+    "daerah": "Bahagian Tawau (Barat), Balung, Bandar Tawau, Pulau Sebatik, Merotai, Kalabakan"
   },
   {
     "jakimCode": "SBH05",
     "negeri": "Sabah",
-    "daerah": "Kudat, Kota Marudu, Pitas, Pulau Banggi, Bahagian Kudat"
+    "daerah": "Bahagian Kudat, Pulau Banggi, Pitas, Kota Marudu, Matunggong, Kudat"
   },
   {
     "jakimCode": "SBH06",
     "negeri": "Sabah",
-    "daerah": "Gunung Kinabalu"
+    "daerah": "Gunung Kinabalu Ketinggian 4,101 m"
   },
   {
     "jakimCode": "SBH07",
     "negeri": "Sabah",
-    "daerah": "Kota Kinabalu, Ranau, Kota Belud, Tuaran, Penampang, Papar, Putatan, Bahagian Pantai Barat"
+    "daerah": "Bahagian Pantai Barat, Ranau, Kota Belud, Tuaran, Tamparuli, Kota Kinabalu, Putatan, Penampang, Papar"
   },
   {
     "jakimCode": "SBH08",
     "negeri": "Sabah",
-    "daerah": "Pensiangan, Keningau, Tambunan, Nabawan, Bahagian Pendalaman (Atas)"
+    "daerah": "Bahagian Pendalaman (Atas), Pensiangan, Nabawan, Sook, Sepulut, Tambunan, Keningau"
   },
   {
     "jakimCode": "SBH09",
     "negeri": "Sabah",
-    "daerah": "Beaufort, Kuala Penyu, Sipitang, Tenom, Long Pasia, Membakut, Weston, Bahagian Pendalaman (Bawah)"
-  },
-
-  {
-    "jakimCode": "SWK01",
-    "negeri": "Sarawak",
-    "daerah": "Limbang, Lawas, Sundar, Trusan"
-  },
-  {
-    "jakimCode": "SWK02",
-    "negeri": "Sarawak",
-    "daerah": "Miri, Niah, Bekenu, Sibuti, Marudi"
-  },
-  {
-    "jakimCode": "SWK03",
-    "negeri": "Sarawak",
-    "daerah": "Pandan, Belaga, Suai, Tatau, Sebauh, Bintulu"
-  },
-  {
-    "jakimCode": "SWK04",
-    "negeri": "Sarawak",
-    "daerah": "Sibu, Mukah, Dalat, Song, Igan, Oya, Balingian, Kanowit, Kapit"
-  },
-  {
-    "jakimCode": "SWK05",
-    "negeri": "Sarawak",
-    "daerah": "Sarikei, Matu, Julau, Rajang, Daro, Bintangor, Belawai"
-  },
-  {
-    "jakimCode": "SWK06",
-    "negeri": "Sarawak",
-    "daerah": "Lubok Antu, Sri Aman, Roban, Debak, Kabong, Lingga, Engkelili, Betong, Spaoh, Pusa, Saratok"
-  },
-  {
-    "jakimCode": "SWK07",
-    "negeri": "Sarawak",
-    "daerah": "Serian, Simunjan, Samarahan, Sebuyau, Meludam"
-  },
-  {
-    "jakimCode": "SWK08",
-    "negeri": "Sarawak",
-    "daerah": "Kuching, Bau, Lundu, Sematan"
-  },
-  {
-    "jakimCode": "SWK09",
-    "negeri": "Sarawak",
-    "daerah": "Zon Khas (Kampung Patarikan)"
+    "daerah": "Bahagian Pendalaman (Bawah), Tenom, Long Pa Sia, Membakut, Beaufort, Kuala Penyu, Weston, Menumbok, Sipitang"
   },
   {
     "jakimCode": "SGR01",
     "negeri": "Selangor",
-    "daerah": "Gombak, Petaling, Sepang, Hulu Langat, Hulu Selangor, Shah Alam"
+    "daerah": "Hulu Selangor"
   },
   {
     "jakimCode": "SGR02",
     "negeri": "Selangor",
-    "daerah": "Kuala Selangor, Sabak Bernam"
+    "daerah": "Gombak"
   },
   {
     "jakimCode": "SGR03",
     "negeri": "Selangor",
-    "daerah": "Klang, Kuala Langat"
+    "daerah": "Petaling"
+  },
+  {
+    "jakimCode": "SGR04",
+    "negeri": "Selangor",
+    "daerah": "Hulu Langat"
+  },
+  {
+    "jakimCode": "SGR05",
+    "negeri": "Selangor",
+    "daerah": "Sepang"
+  },
+  {
+    "jakimCode": "SGR06",
+    "negeri": "Selangor",
+    "daerah": "Sabak Bernam"
+  },
+  {
+    "jakimCode": "SGR07",
+    "negeri": "Selangor",
+    "daerah": "Kuala Selangor"
+  },
+  {
+    "jakimCode": "SGR08",
+    "negeri": "Selangor",
+    "daerah": "Klang"
+  },
+  {
+    "jakimCode": "SGR09",
+    "negeri": "Selangor",
+    "daerah": "Kuala Langat"
+  },
+  {
+    "jakimCode": "SWK01",
+    "negeri": "Sarawak",
+    "daerah": "Bario, Ba'kelalan"
+  },
+  {
+    "jakimCode": "SWK02",
+    "negeri": "Sarawak",
+    "daerah": "Merapok"
+  },
+  {
+    "jakimCode": "SWK03",
+    "negeri": "Sarawak",
+    "daerah": "Lawas, Sundar, Trusan, Limbang, Nanga Mendamit"
+  },
+  {
+    "jakimCode": "SWK04",
+    "negeri": "Sarawak",
+    "daerah": "Sungai Asap, Long Murum, Long Busang, Belaga"
+  },
+  {
+    "jakimCode": "SWK05",
+    "negeri": "Sarawak",
+    "daerah": "Miri, Bekenu, Sibuti, Marudi, Mulu, Subis, Beluru, Tinjar, Telang Usan, Long Lama, Long Bedian, Niah, Suai"
+  },
+  {
+    "jakimCode": "SWK06",
+    "negeri": "Sarawak",
+    "daerah": "Sebauh, Pandan, Bintulu, Tatau"
+  },
+  {
+    "jakimCode": "SWK07",
+    "negeri": "Sarawak",
+    "daerah": "Bukit Mabong, Nanga Merit, Kapit, Song"
+  },
+  {
+    "jakimCode": "SWK08",
+    "negeri": "Sarawak",
+    "daerah": "Balingian, Mukah, Oya, Dalat, Igan, Selangau, Kanowit, Sibu"
+  },
+  {
+    "jakimCode": "SWK09",
+    "negeri": "Sarawak",
+    "daerah": "Matu, Daro, Julau, Bintangor, Pakan, Meradong, Sarikei, Tanjung Manis, Belawai, Rajang"
+  },
+  {
+    "jakimCode": "SWK10",
+    "negeri": "Sarawak",
+    "daerah": "Kabong, Roban, Saratok, Nanga Budu, Pusa, Debak, Spaoh, Betong, Lubok Antu, Engkilili, Sri Aman, Lingga, Pantu"
+  },
+  {
+    "jakimCode": "SWK11",
+    "negeri": "Sarawak",
+    "daerah": "Maludam, Sebuyau, Simunjan, Gedong, Tebedu, Balai Ringin, Serian, Sadong Jaya, Asajaya, Samarahan"
+  },
+  {
+    "jakimCode": "SWK12",
+    "negeri": "Sarawak",
+    "daerah": "Siburan, Padawan, Bau, Kuching, Lundu, Sematan"
   },
   {
     "jakimCode": "TRG01",
