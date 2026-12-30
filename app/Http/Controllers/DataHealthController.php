@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use App\Models\PrayerTime;
 use App\Models\PrayerZone;
+use App\Models\PrayerZoneNext;
 use Carbon\Carbon;
 use Illuminate\Http\Request;
 
@@ -13,7 +14,9 @@ class DataHealthController extends Controller
     {
         $selectedYear = (int) $request->input('year', Carbon::now()->year);
 
-        $zones = PrayerZone::query()
+        $zoneQuery = $selectedYear < 2027 ? PrayerZone::query() : PrayerZoneNext::query();
+
+        $zones = $zoneQuery
             ->select('jakim_code', 'negeri', 'daerah')
             ->orderBy('negeri')
             ->orderBy('daerah')
@@ -37,7 +40,7 @@ class DataHealthController extends Controller
             }
 
             $missingZones = $zones->filter(
-                fn (PrayerZone $zone) => !$availableZoneCodes->contains($zone->jakim_code)
+                fn ($zone) => !$availableZoneCodes->contains($zone->jakim_code)
             );
 
             $missingCoverage = $missingZones
