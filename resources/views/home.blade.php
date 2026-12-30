@@ -1,12 +1,12 @@
 @extends('layouts.app')
 
 @php
-    $bannerHref = route('announcement', '2026-11-22-selangor-zone-update');
+    $bannerHref = route('announcements');
 @endphp
 
 @section('top-banner')
-    <x-top-banner :href="$bannerHref">
-        Selangor prayer time zones are changing in 2027.
+    <x-top-banner :href="$bannerHref" :linkText="'See announcements'">
+        Selangor & Sarawak prayer time zones are changing in 2027.
     </x-top-banner>
 @endsection
 
