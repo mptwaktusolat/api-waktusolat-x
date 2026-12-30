@@ -12,9 +12,16 @@
             <h1 class="text-3xl font-light leading-tight tracking-tight text-base-content sm:text-4xl md:text-5xl">
                 {{ $announcement->title }}
             </h1>
-            <time datetime="{{ $announcement->date->toDateString() }}" class="text-base-content/60">
-                {{ $announcement->displayDate() }}
-            </time>
+            <div class="flex flex-wrap items-center gap-x-2">
+                <time datetime="{{ $announcement->date->toDateString() }}" class="text-base-content/40 tabular-nums">
+                    {{ $announcement->displayDate() }}
+                </time>
+                @if ($announcement->updatedAt)
+                    <span class="text-base-content/60">
+                        Revised {{ $announcement->displayUpdatedDate() }}.
+                    </span>
+                @endif
+            </div>
         </div>
     </section>
 

@@ -10,7 +10,15 @@ final readonly class Announcement
 {
     private const DISPLAY_DATE_FORMAT = 'j F Y';
 
-    public function __construct(public string $slug, public string $title, public string $summary, public CarbonImmutable $date, public string $body, public ?string $image = null) {}
+    public function __construct(
+        public string $slug,
+        public string $title,
+        public string $summary,
+        public CarbonImmutable $date,
+        public string $body,
+        public ?string $image = null,
+        public ?CarbonImmutable $updatedAt = null,
+    ) {}
 
     /**
      * Absolute URL of the social share (og:image / twitter:image) cover, if one is set.
@@ -29,6 +37,11 @@ final readonly class Announcement
     public function displayDate(): string
     {
         return $this->date->format(self::DISPLAY_DATE_FORMAT);
+    }
+
+    public function displayUpdatedDate(): ?string
+    {
+        return $this->updatedAt?->format(self::DISPLAY_DATE_FORMAT);
     }
 
     public function html(): string

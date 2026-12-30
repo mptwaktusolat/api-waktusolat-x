@@ -90,6 +90,9 @@ class AnnouncementRepository
             date: CarbonImmutable::parse(substr($slug, 0, 10)),
             body: $parsed->getContent(),
             image: $frontMatter['image'] ?? null,
+            updatedAt: isset($frontMatter['updatedAt'])
+                ? CarbonImmutable::parse($frontMatter['updatedAt'])
+                : null,
         );
     }
 
