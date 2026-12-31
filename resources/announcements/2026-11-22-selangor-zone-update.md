@@ -2,14 +2,12 @@
 title: 'Selangor to use district based zone starting 2027'
 summary: 'Selangor will change the current three (3) zones system to nine (9) zones based on district in Selangor.'
 image: images/posts/meta-selangor-update-2027-optim.jpg
-updatedAt: '2026-12-30'
+updatedAt: '2027-01-01'
 ---
 
 ## Summary
 
 Selangor will implement district-based prayer time zoning starting next year (2027). The original three (3) zones will become nine (9) zones.
-
-~~We don't have the zones or prayer time data for 2027 yet. **More information will be added to this entry from time to time.**~~
 
 <table>
   <thead>
@@ -70,13 +68,15 @@ Selangor will implement district-based prayer time zoning starting next year (20
   </tbody>
 </table>
 
-We've added a **new temporary endpoint**: [`/zones/next`](https://api.waktusolat.app/docs#tag/zones/GET/zones/next) to allow your app/integrations are ready to account for these changes. The [`/zones`](https://api.waktusolat.app/docs#tag/zones/GET/zones) endpoint will be updated to match the latest zones starting midnight of new year.
+**All endpoints;** prayer time, zones, jadual solat endpoints has been updated with the latest zones data as well as prayer data for 2027.
 
-Please expect the changes to be reflected in the `/zones` endpoint. We are still working on updating the zones polygons.
+[Zones polygons](https://peta.waktusolat.app) (the data that powering up location detection from user's coordinate) has been updated. Some area have been assigned to a new zone code.
+
+If you have any **feedbacks**, open an issue or shoot us an email at [salam@waktusolat.app](mailto:salam@waktusolat.app).
 
 ## Special Thanks
 
-Shoutout to those who provided insights and brought matters to our attention.
+Shoutout to those who provided contributions, insights and brought matters to our attention.
 
 [Xilantra](https://github.com/Xilantra), [haztech-my](https://github.com/haztech-my), [ragibkl](https://github.com/ragibkl), and others.
 
