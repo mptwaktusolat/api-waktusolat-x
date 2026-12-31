@@ -20,8 +20,9 @@ class SitemapController extends Controller
                 'lastmod' => $announcement->date->toDateString(),
             ]);
 
-        return response()
-            ->view('sitemap', ['urls' => $pages->concat($posts)])
-            ->header('Content-Type', 'application/xml');
+        $xml = '<?xml version="1.0" encoding="UTF-8"?>'."\n"
+            .view('sitemap', ['urls' => $pages->concat($posts)])->render();
+
+        return response($xml)->header('Content-Type', 'application/xml');
     }
 }
