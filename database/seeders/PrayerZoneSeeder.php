@@ -39,7 +39,7 @@ class PrayerZoneSeeder extends Seeder
 
         try {
             foreach ($zones as $zone) {
-                DB::table('prayer_zones')->insert([
+                DB::table('prayer_zones_next')->insert([
                     'jakim_code' => $zone['jakimCode'],
                     'negeri' => $zone['negeri'],
                     'daerah' => $zone['daerah'],
