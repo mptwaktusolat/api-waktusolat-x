@@ -2,7 +2,7 @@
 
 namespace App\Console\Commands\Resource;
 
-use App\Models\PrayerZone;
+use App\Models\PrayerZoneNext;
 use Carbon\Carbon;
 use Exception;
 use Illuminate\Console\Command;
@@ -68,7 +68,7 @@ class FetchWaktuSolatFromSource extends Command
         $this->info("Date range: {$dateStart} to {$dateEnd}");
 
         // Get all zones from database
-        $zones = PrayerZone::select('jakim_code', 'negeri', 'daerah')->get();
+        $zones = PrayerZoneNext::select('jakim_code', 'negeri', 'daerah')->get();
 
         if ($zones->isEmpty()) {
             $this->error('No prayer zones found in database.');
