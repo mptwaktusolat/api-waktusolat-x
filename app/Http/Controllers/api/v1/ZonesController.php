@@ -3,7 +3,6 @@
 namespace App\Http\Controllers\api\v1;
 
 use App\Http\Controllers\api\BaseQueryController;
-use App\Models\PrayerZone;
 use App\Models\PrayerZoneNext;
 use Exception;
 use Illuminate\Database\QueryException;
@@ -25,22 +24,6 @@ class ZonesController extends BaseQueryController
      */
     public function index()
     {
-        $data = PrayerZone::select('jakim_code as jakimCode', 'negeri', 'daerah')->get();
-
-        return response()->json($data);
-    }
-
-    /**
-     * All Zones for 2027 (TEMPORARY)
-     *
-     * FOR TESTING ONLY. DO NOT USE IN PRODUCTION. WILL BE REMOVED.
-     *
-     * Return all zones information based on JAKIM Zones that was updated for the year 2027. See announcement for details.
-     *
-     * @return mixed|JsonResponse
-     */
-    public function zonesNext()
-    {
         $data = PrayerZoneNext::select('jakim_code as jakimCode', 'negeri', 'daerah')->get();
 
         return response()->json($data);
@@ -55,7 +38,7 @@ class ZonesController extends BaseQueryController
      */
     public function getByState(string $state)
     {
-        $data = PrayerZone::select('jakim_code as jakimCode', 'negeri', 'daerah')
+        $data = PrayerZoneNext::select('jakim_code as jakimCode', 'negeri', 'daerah')
             ->where('jakim_code', 'like', "{$state}%")
             ->get();
 
